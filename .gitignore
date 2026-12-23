@@ -1,0 +1,7 @@
+node_modules
+dist
+
+# local backup archives
+*.tgz
+_removed-*/
+.env*
