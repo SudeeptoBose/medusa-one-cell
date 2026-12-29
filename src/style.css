@@ -12,6 +12,7 @@ button:hover{background:rgb(255 233 210/.12)}
 button:focus-visible{outline:2px solid var(--cream);outline-offset:-2px}
 .bar{position:fixed;top:14px;right:14px;display:flex;gap:2px}
 .name{position:fixed;top:14px;left:28px;margin:0;font:inherit;line-height:44px}
+.by{position:fixed;top:46px;left:28px;padding:6px 0;color:inherit;font-size:14px;opacity:.85;text-decoration:none}.by:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}.by:focus-visible{outline:2px solid var(--cream);outline-offset:4px}
 .read{position:fixed;left:28px;bottom:26px;pointer-events:none;max-width:min(80vw,560px)}
 .num{display:block;font-size:clamp(88px,19vh,210px);line-height:.8;font-weight:240;letter-spacing:-.03em;margin-left:-.04em;font-variant-numeric:tabular-nums;text-shadow:0 0 60px rgb(20 0 5/.5)}
 .what{margin:16px 0 0;font-size:19px;font-weight:620}
@@ -20,5 +21,5 @@ button:focus-visible{outline:2px solid var(--cream);outline-offset:-2px}
 .ring circle{fill:none;stroke:var(--cream);transform-origin:50% 50%}
 .wait{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;transition:opacity 1.2s}
 .wait p{max-width:34ch;text-align:center;padding:0 24px}
-@media (max-width:600px){.name{left:20px}.read{left:20px;bottom:20px}.bar{right:6px}}
+@media (max-width:600px){.name,.by{left:20px}.read{left:20px;bottom:20px}.bar{right:6px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}

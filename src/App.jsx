@@ -182,6 +182,7 @@ export default function App() {
       {!film && (
         <>
           <h1 className="name">Medusa</h1>
+          <a className="by" href="https://studio.sudeeptobose.com" target="_blank" rel="noopener">by Sudeepto Bose, Really Tired Studios</a>
           <div className="bar">
             {stage.k > 0 && <button id="again" onClick={() => bind.current.world?.rewind()}>Back to one cell</button>}
             {!framed && <button id="film" onClick={record}>Film it</button>}
